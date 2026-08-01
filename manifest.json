@@ -1,0 +1,12 @@
+{
+  "name": "Mega Chuletas Chepe",
+  "short_name": "Chuletas Chepe",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#090909",
+  "theme_color": "#ff7a00",
+  "icons": [
+    { "src": "./images/logo-chepe.svg", "sizes": "512x512", "type": "image/svg+xml" },
+    { "src": "./images/logo-chepe.svg", "sizes": "512x512", "type": "image/svg+xml" }
+  ]
+}
